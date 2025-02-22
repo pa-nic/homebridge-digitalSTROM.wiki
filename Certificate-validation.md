@@ -10,12 +10,16 @@ By default, the plugin establishes a secure connection to the dSS server using h
 Provide the SHA-256 of your dSS server certificate.
 The following **formats** are **allowed** (lower/upper/mixed case):
 ```
+# Default
 7274BAD7A7D9E42A992F7D417050F8324712C6E2E7R344EDAD53D54B9BF6295B
 
+# Separated by colon
 72:74:BA:D7:A7:D9:E4:2A:99:2F:7D:41:70:50:F8:32:47:12:C6:E2:E7:R3:44:ED:AD:53:D5:4B:9B:F6:29:5B
 
+# Separated by dash
 72-74-BA-D7-A7-D9-E4-2A-99-2F-7D-41-70-50-F8-32-47-12-C6-E2-E7-R3-44-ED-AD-53-D5-4B-9B-F6-29-5B
 
+# Separated by spaces
 72 74 BA D7 A7 D9 E4 2A 99 2F 7D 41 70 50 F8 32 47 12 C6 E2 E7 R3 44 ED AD 53 D5 4B 9B F6 29 5B
 ```
 
