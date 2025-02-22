@@ -1,10 +1,13 @@
 # Certificate validation (optional)
 
 This is an _optional_ setting allowing homebridge to validate the dSS self signed certificate by comparing the SHA-256 fingerprints.
-
 If you do not need/want this, just leave the field as it is (default/empty).
 
-To enable the validation check, provide the SHA-256 of your dSS server certificate.
+By default, the plugin establishes a secure connection to the dSS server using https but does not check the self signed certificate of the server.
+
+## Enable the validation check
+
+Provide the SHA-256 of your dSS server certificate.
 The following **formats** are **allowed** (lower/upper/mixed case):
 ```
 7274BAD7A7D9E42A992F7D417050F8324712C6E2E7R344EDAD53D54B9BF6295B
