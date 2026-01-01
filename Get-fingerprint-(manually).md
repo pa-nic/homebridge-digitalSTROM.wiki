@@ -1,4 +1,4 @@
-**By default, the plugin will provide you the certificate fingerprint for copy&paste, as described in the setup guide.**
+**By default, the plugin will provide you the certificate fingerprint for copy & paste, as described in the setup guide.**
 
 If you wish do get the fingerprint manually, follow the information below.
 
