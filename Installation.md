@@ -58,4 +58,4 @@ Save, restart your Homebridge and you're set and done.
 
 
 > [!TIP]
-> You can get the certificate fingerprint also manually via you browser as described [here](https://github.com/pa-nic/homebridge-digitalSTROM/wiki/Get-fingerprint-(manually))
+> You can get the certificate fingerprint also manually via your browser as described [here](https://github.com/pa-nic/homebridge-digitalSTROM/wiki/Get-fingerprint-(manually))
